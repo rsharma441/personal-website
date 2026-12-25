@@ -1,6 +1,10 @@
 {
-  "buildCommand": "npx expo export --platform web && cp -r public/. dist/",
+  "buildCommand": "npx expo export --platform web && cp -r public/. dist/ && cp dist/+not-found.html dist/404.html",
   "outputDirectory": "dist",
   "framework": null,
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/about", "destination": "/", "permanent": true },
+    { "source": "/links", "destination": "/#work", "permanent": true }
+  ]
 }

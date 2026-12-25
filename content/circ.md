@@ -183,8 +183,8 @@ $$
 
 Where:
 
-- \(N\) represents economic participants (individuals, businesses, institutions)
-- \(E\) represents transaction edges.
+- $N$ represents economic participants (individuals, businesses, institutions)
+- $E$ represents transaction edges.
 
 Each transaction is defined as:
 
@@ -194,10 +194,10 @@ $$
 
 Where:
 
-- \(i\) = sender node
-- \(j\) = receiver node
-- \(t\) = timestamp
-- \(v\) = transaction value.
+- $i$ = sender node
+- $j$ = receiver node
+- $t$ = timestamp
+- $v$ = transaction value.
 
 Currency moves through the network similarly to **flow through infrastructure systems**.
 
@@ -229,8 +229,8 @@ $$
 
 Where:
 
-- \( \alpha \) controls locality sensitivity
-- \( \beta \) controls incentive strength.
+- $\alpha$ controls locality sensitivity
+- $\beta$ controls incentive strength.
 
 ---
 
@@ -260,7 +260,7 @@ $$
 
 Where:
 
-- \( \gamma \) controls stagnation sensitivity.
+- $\gamma$ controls stagnation sensitivity.
 
 ---
 
@@ -320,8 +320,8 @@ $$
 
 Where:
 
-- \(A\) = adjacency matrix
-- \(D\) = degree matrix.
+- $A$ = adjacency matrix
+- $D$ = degree matrix.
 
 Flow smoothness objective:
 
@@ -353,7 +353,7 @@ $$
 
 Where:
 
-- \( \eta \) is the learning rate.
+- $\eta$ is the learning rate.
 
 This allows the economic system to **adapt incentive parameters automatically**.
 
@@ -525,11 +525,11 @@ $$
 
 Where:
 
-- \(P_b\) = price of business \(b\)
-- \(L\_{cb}\) = locality score
-- \(A_b\) = business attractiveness
-- \(H\_{cb}\) = consumer habit or prior preference
-- \(\epsilon\) = stochastic noise
+- $P_b$ = price of business $b$
+- $L_{cb}$ = locality score
+- $A_b$ = business attractiveness
+- $H_{cb}$ = consumer habit or prior preference
+- $\epsilon$ = stochastic noise
 
 Transaction probabilities follow a softmax distribution:
 
@@ -558,8 +558,8 @@ $$
 
 Where:
 
-- \( \alpha \) controls geographic sensitivity
-- \( \beta \) controls the magnitude of the locality multiplier.
+- $\alpha$ controls geographic sensitivity
+- $\beta$ controls the magnitude of the locality multiplier.
 
 ---
 
@@ -603,8 +603,8 @@ $$
 
 Where:
 
-- \(R_b\) = local recirculation rate of business \(b\)
-- \(L_b\) = leakage rate
+- $R_b$ = local recirculation rate of business $b$
+- $L_b$ = leakage rate
 
 Effective transaction value becomes:
 
@@ -694,7 +694,7 @@ Parameters dynamically update using gradient-descent optimization.
 
 ## 14.10 Adaptive Parameter Updates
 
-Every \(K\) simulation steps (e.g., 30 days), system parameters are updated.
+Every $K$ simulation steps (e.g., 30 days), system parameters are updated.
 
 Define parameter vector:
 
