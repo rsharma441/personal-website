@@ -164,21 +164,30 @@ export const INTERESTS: Interest[] = [
   { name: 'Comic Creation',                 e_d: 6, i_c: 4, a_c: 7, examples: 'Panels and narrative',                 category: 'Writing' },
 ];
 
-export const CATEGORY_COLORS: Record<string, string> = {
-  'Art':              '#FF007A',
-  'Comedy':           '#FF6B35',
-  'Cooking':          '#FFD166',
-  'Crafts':           '#06D6A0',
-  'Emotional Health': '#C77DFF',
-  'Fashion':          '#FF84E8',
-  'Fitness':          '#52EFAA',
-  'Music':            '#A8FF3D',
-  'Outdoor':          '#48CAE4',
-  'Professional':     '#9DB4C0',
-  'Puzzles':          '#FF9F1C',
-  'Reading':          '#E040FB',
-  'Sports':           '#4895EF',
-  'Travel':           '#2EC4B6',
-  'TV and Film':      '#FF6B6B',
-  'Writing':          '#F7ECE1',
+// Color groups related categories. Shape identifies the category, so the map
+// never relies on color alone.
+const INK = '#18083E';
+const BLUE = '#2340D9';
+const RED = '#D92E12';
+const WINE = '#8E0F3C';
+const GREEN = '#0B6B45';
+
+/** `path` is drawn in a 24 x 24 viewBox with the evenodd fill rule. */
+export const CATEGORIES: Record<string, { color: string; path: string }> = {
+  Art: { color: RED, path: 'M12 1a5.5 5.5 0 0 1 5.4 6.6A5.5 5.5 0 1 1 16.4 17.4 5.5 5.5 0 1 1 7.6 17.4 5.5 5.5 0 1 1 6.6 7.6 5.5 5.5 0 0 1 12 1Z' },
+  Crafts: { color: RED, path: 'M1 9L6.5 3 12 9 17.5 3 23 9V20L17.5 14 12 20 6.5 14 1 20Z' },
+  Cooking: { color: RED, path: 'M1 8H23A11 11 0 0 1 1 8Z' },
+  Fashion: { color: RED, path: 'M2 2H22L15 12 22 22H2L9 12Z' },
+  Writing: { color: RED, path: 'M12 0C21 8 21 16 12 24 3 16 3 8 12 0Z' },
+  Music: { color: BLUE, path: 'M12 1A11 11 0 1 1 12 23 11 11 0 1 1 12 1ZM12 8A4 4 0 1 0 12 16 4 4 0 1 0 12 8Z' },
+  Professional: { color: INK, path: 'M2.5 2.5H21.5V21.5H2.5Z' },
+  Puzzles: { color: INK, path: 'M8 1H16V8H23V16H16V23H8V16H1V8H8Z' },
+  Reading: { color: INK, path: 'M1 4L12 8 23 4V18L12 22 1 18Z' },
+  Comedy: { color: WINE, path: 'M1 6Q12 14 23 6 21 21 12 21 3 21 1 6Z' },
+  'Emotional Health': { color: WINE, path: 'M12 1C17 8 20 12 20 16A8 7.5 0 0 1 4 16C4 12 7 8 12 1Z' },
+  Travel: { color: WINE, path: 'M12 0L22 23 12 17 2 23Z' },
+  'TV and Film': { color: WINE, path: 'M4 1L23 12 4 23Z' },
+  Fitness: { color: GREEN, path: 'M12 0.5L22 6.2V17.8L12 23.5 2 17.8V6.2Z' },
+  Outdoor: { color: GREEN, path: 'M0 21L8.5 4 13 12 16 8 24 21Z' },
+  Sports: { color: GREEN, path: 'M12 0L24 12 12 24 0 12Z' },
 };
