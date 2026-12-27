@@ -4,7 +4,26 @@
   "framework": null,
   "cleanUrls": true,
   "redirects": [
-    { "source": "/about", "destination": "/", "permanent": true },
-    { "source": "/links", "destination": "/#work", "permanent": true }
+    {
+      "source": "/about",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/links",
+      "destination": "/#work",
+      "permanent": true
+    },
+    {
+      "source": "/music",
+      "destination": "/music/",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/music/:path*",
+      "destination": "https://rsharma441.github.io/:path*"
+    }
   ]
 }
