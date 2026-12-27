@@ -1,5 +1,5 @@
 {
-  "buildCommand": "npx expo export --platform web && cp -r public/. dist/ && cp dist/+not-found.html dist/404.html",
+  "buildCommand": "npx expo export --platform web && cp -r public/. dist/ && cp dist/+not-found.html dist/404.html && rm -rf dist/music && git clone --depth 1 --branch gh-pages https://github.com/rsharma441/rsharma441.github.io.git dist/music && rm -rf dist/music/.git dist/music/vercel.json",
   "outputDirectory": "dist",
   "framework": null,
   "cleanUrls": true,
@@ -18,12 +18,6 @@
       "source": "/music",
       "destination": "/music/",
       "permanent": true
-    }
-  ],
-  "rewrites": [
-    {
-      "source": "/music/:path*",
-      "destination": "https://rsharma441.github.io/:path*"
     }
   ]
 }
